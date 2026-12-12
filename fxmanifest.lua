@@ -6,7 +6,7 @@ name 'kd_loadingscreen'
 author 'Koma Development · komadev.dk'
 description 'A clean, cinematic loading screen with smooth transitions'
 version '1.0.0'
-repository 'https://komadev.dk'
+repository 'https://github.com/OnkelKoma/KD-LoadingScreen'
 
 loadscreen 'web/index.html'
 loadscreen_manual_shutdown 'yes'
