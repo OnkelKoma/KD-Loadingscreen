@@ -131,3 +131,7 @@ The included screenshots are from GTA V and are only meant as examples. Swap the
 Made with ❤️ by **[Koma Development](https://komadev.dk)**
 
 </div>
+
+## What's new in 1.0.1
+
+- Built-in update check: the server console and admins are told when a new version is out
